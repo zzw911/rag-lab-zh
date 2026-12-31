@@ -1,0 +1,9 @@
+# 运行依赖（离线 demo 与测试均不需要联网）
+# 本项目刻意不依赖 faiss / chromadb / sentence-transformers / langchain / sklearn，
+# 检索、索引、BM25、LSA 全部由标准库 + numpy 实现。
+
+numpy>=1.24
+matplotlib>=3.5
+
+# 开发/测试依赖
+pytest>=7.0

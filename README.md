@@ -4,6 +4,12 @@
 
 **[评测报告](results/eval_report.md) · [问答示例](results/sample_answers.md) · [逐题数据](results/metrics.json) · [评测集](data/eval/qa.jsonl)**
 
+## 找对了文章，为什么还会答偏？
+
+给原来的 42 道题补上章节标注后，重排让首条文档命中达到 42/42，但只有 36/42 的首条结果选对了章节。运行 `python scripts/eval_sections.py`，可以查看每道题在重排前后的目标章节位置。
+
+[案例分析与复现命令](docs/section-retrieval.md) · [逐题排名](results/sections.md) · [章节标注](data/eval/sections.json)
+
 ## 试一次问答
 
 在仓库根目录用 Python 运行，建议使用独立的虚拟环境。本次验证环境为 Windows、Python 3.14、NumPy 2.4.6。
